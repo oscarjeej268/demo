@@ -79,7 +79,7 @@
             loadJSON("/versions", (response) => {
                 const offlineStatus = document.getElementById("offline-status");
                 if (!response) {
-                    loadJSON("https://cdn.emulatorjs.org/versions.json", resp => loadVersions(resp));
+                    loadJSON("https://raw.githubusercontent.com/oscarjeej268/demo/main/versions.json", resp => loadVersions(resp));
                     offlineStatus.textContent = "Offline Status: NOT INSTALLED";
                 } else {
                     loadVersions(response);
