@@ -191,7 +191,7 @@
                 div.appendChild(sub)
                 document.body.appendChild(div)
 
-                const cdn = window.cdn || "https://cdn.emulatorjs.org/stable/data/"
+                const cdn = "data/";
 
                 window.EJS_player = "#game";
                 window.EJS_gameName = parts.shift();
@@ -200,8 +200,7 @@
                 window.EJS_core = core;
                 window.EJS_pathtodata = cdn;
                 window.EJS_startOnLoaded = true;
-                window.EJS_AdUrl = "ads.html";
-                window.EJS_DEBUG_XX = window.debug;
+                window.EJS_DEBUG_XX = true;
                 if (window.language !== "auto") {
                     window.EJS_language = window.language;
                 }
